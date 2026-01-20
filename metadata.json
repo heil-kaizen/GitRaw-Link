@@ -1,0 +1,5 @@
+{
+  "name": "Raw Github",
+  "description": "A minimal terminal-style tool to convert GitHub file URLs to direct raw.githubusercontent.com links.",
+  "requestFramePermissions": []
+}
